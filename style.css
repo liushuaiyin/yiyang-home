@@ -1,0 +1,226 @@
+/* ===== 魅力宜阳 全站样式 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft Yahei", "微软雅黑", sans-serif;
+}
+
+body {
+    background-color: #f3f5f8;
+    color: #333;
+}
+
+/* 页头 */
+.header-top {
+    background: linear-gradient(180deg, #3d7fbe, #3474b3);
+    color: #fff;
+    text-align: center;
+    padding: 28px 10px 24px;
+}
+
+.header-top h1 {
+    font-size: 36px;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+
+.header-top .subtitle {
+    font-size: 15px;
+    opacity: 0.9;
+    letter-spacing: 2px;
+}
+
+/* 导航栏 */
+.nav {
+    background: #2c5b88;
+    display: flex;
+    border-bottom: 3px solid #f2992e;
+    padding-left: 40px;
+}
+
+.nav a {
+    color: #fff;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-size: 17px;
+    transition: background 0.2s;
+}
+
+.nav a:hover {
+    background: #38699a;
+}
+
+.nav a.active {
+    background: #f2992e;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* 主体两栏 */
+.container {
+    width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 68% 30%;
+    gap: 2%;
+    align-items: start;
+}
+
+.main {
+    background: #fff;
+    padding: 28px;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.main h2 {
+    border-left: 5px solid #d4832b;
+    padding-left: 10px;
+    color: #224466;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.main h3 {
+    color: #2c5b88;
+    font-size: 18px;
+    margin: 22px 0 10px;
+}
+
+.main p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+    text-indent: 2em;
+}
+
+.main img {
+    width: 100%;
+    margin: 14px 0 6px;
+    border-radius: 4px;
+    display: block;
+}
+
+.main .caption {
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+    text-indent: 0;
+    margin-bottom: 18px;
+}
+
+/* 信息列表 */
+.info-list {
+    list-style: none;
+    margin: 10px 0 18px;
+}
+
+.info-list li {
+    font-size: 16px;
+    line-height: 2;
+    padding-left: 4px;
+    border-bottom: 1px dashed #e2e6ea;
+}
+
+.info-list li span {
+    display: inline-block;
+    width: 96px;
+    color: #2c5b88;
+    font-weight: bold;
+}
+
+/* 侧边栏 */
+.sidebar {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar h3 {
+    color: #2c5b88;
+    font-size: 17px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e8ecef;
+    margin-bottom: 12px;
+}
+
+.sidebar .nav-link {
+    display: block;
+    margin: 9px 0;
+    color: #2c5b88;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.sidebar .nav-link:hover {
+    color: #f2992e;
+    text-decoration: underline;
+}
+
+.tip {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+/* 留言表单 */
+form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #444;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3474b3;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    margin-top: 14px;
+    padding: 9px;
+    background: #f2992e;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #dd881f;
+}
+
+/* 页脚 */
+.footer {
+    background: #2c5b88;
+    color: #cddceb;
+    text-align: center;
+    padding: 18px 10px;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 40px;
+}
